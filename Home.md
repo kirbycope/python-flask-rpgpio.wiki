@@ -12,9 +12,9 @@ Open the file `flaskapp.py` using Thorny and click 'Run'. Or, use the command-li
 *Note*: This will only work on a Raspberry Pi due to a check done by the Rpi.GPIO library.
 
 ### Developing the Web App on Non-RPi Devices
-Open the file `devapp.py` using your favorite Python IDE. This file and its sibling `devblueprint.py` remove the references to the RPi.GPIO library therby enabling the UI (and some of the api) to be available on non-Raspberry devices.
+Open the file `devapp.py` using your favorite Python IDE. This file and its sibling `devblueprint.py` remove the references to the RPi.GPIO library thereby enabling the UI (and some of the API) to be available on non-Raspberry devices.
 
 ## Basics
 The API is in the file `flaskblueprint.py`.
 <br>
-A web app `flaskapp.py`` is provided to demonstrate the usage.
+A web app `flaskapp.py` is provided to demonstrate the usage.
