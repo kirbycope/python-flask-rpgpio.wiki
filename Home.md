@@ -17,4 +17,6 @@ Open the file `devapp.py` using your favorite Python IDE. This file and its sibl
 ## Basics
 The API is in the file `flaskblueprint.py`.
 <br>
-A web app `flaskapp.py` is provided to demonstrate the usage.
+A web app `flaskapp.py` is provided to demonstrate the usage. The buttons on the page are setup as `OutputDevice`s, meaning that they can be turned on and off by alternating `HIGH` and `LOW` signals.
+<br>
+In the `Relay` example, the user can toggle on and off the different relays if the wiring and parts diagrams are followed.
